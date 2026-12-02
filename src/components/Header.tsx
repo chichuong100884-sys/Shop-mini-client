@@ -8,7 +8,7 @@ export default function Header({ cartCount, onCartClick }: Props) {
         <header className="header">
             <div className="container header-inner">
                 <a href="/" className="logo">
-                    Shop<span>Mini</span>
+                    🧋 TraSua<span>Shop</span>
                 </a>
                 <nav className="nav">
                     <a href="/">Trang chủ</a>

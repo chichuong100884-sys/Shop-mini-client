@@ -3,10 +3,10 @@ export default function Banner() {
         <section className="container">
             <div className="banner">
                 <div>
-                    <h2>Siêu sale cuối năm – Giảm đến 50%</h2>
-                    <p>Hàng ngàn sản phẩm thời trang, điện tử, gia dụng đang chờ bạn.</p>
+                    <h2>Trà sữa ngon mỗi ngày – Giảm đến 50%</h2>
+                    <p>Hồng trà, trà xanh, trà ô long, trà sữa... pha mới, giao nhanh tận nơi.</p>
                 </div>
-                <button className="btn banner-btn">Mua ngay</button>
+                <button className="btn banner-btn">Đặt ngay</button>
             </div>
         </section>
     );

@@ -6,9 +6,9 @@ import { formatPrice } from "../src/utils/format.ts";
 import { filterProducts, getCategories, searchByPriceRange, groupByCategory } from "../src/utils/product.ts";
 
 let cart: CartItem[] = [];
-cart = addToCart(cart, products[0]);      // Áo thun x1
-cart = addToCart(cart, products[0], 2);   // Áo thun x3
-cart = addToCart(cart, products[3]);      // Bình giữ nhiệt x1
+cart = addToCart(cart, products[0]);      // Hồng Trà Đài Loan x1
+cart = addToCart(cart, products[0], 2);   // Hồng Trà Đài Loan x3
+cart = addToCart(cart, products[3]);      // Hồng Trà Vải Thiều x1
 console.log("Số sản phẩm:", countItems(cart));
 console.log("Tổng tiền:", formatPrice(calcTotal(cart)));
 
@@ -18,17 +18,17 @@ console.log(cart.map((i) => `${i.product.name} x${i.quantity}`));
 
 console.log("Danh mục:", getCategories(products));
 console.log(
-    "Điện tử, giá tăng dần:",
-    filterProducts(products, { category: "Điện tử", sort: "asc" }).map((p) => p.name)
+    "Trà Sữa, giá tăng dần:",
+    filterProducts(products, { category: "Trà Sữa", sort: "asc" }).map((p) => p.name)
 );
 console.log(
-    "Tìm 'áo', tối đa 300k:",
-    filterProducts(products, { keyword: "áo", maxPrice: 300000 }).map((p) => p.name)
+    "Tìm 'sữa', tối đa 30k:",
+    filterProducts(products, { keyword: "sữa", maxPrice: 30000 }).map((p) => p.name)
 );
 
 // ----- Bài tập về nhà -----
 console.log(
-    "Giá 200k-600k:",
-    searchByPriceRange(products, 200000, 600000).map((p) => p.name)
+    "Giá 24k-29k:",
+    searchByPriceRange(products, 24000, 29000).map((p) => p.name)
 );
 console.log("Số sản phẩm theo danh mục:", groupByCategory(products));
