@@ -5,10 +5,11 @@ export type Product = {
     image: string;
     category: string;
     stock: number;
+    description?: string;
 };
 
 // Ảnh nằm trong public/fileuploads, tên file trùng tên sản phẩm
-const img = (file: string) => `public/fileuploads/${encodeURIComponent(file)}.jpg`;
+const img = (file: string) => `/fileuploads/${encodeURIComponent(file)}.jpg`;
 
 export const products: Product[] = [
     { id: 1, name: "Hồng Trà Đài Loan", price: 21000, image: img("Hồng Trà Đài Loan"), category: "Hồng Trà", stock: 30 },

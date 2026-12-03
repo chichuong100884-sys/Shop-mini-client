@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import type { Product } from "../data/products";
 import { getCategories } from "../utils/product";
 
@@ -13,9 +14,9 @@ export default function CategoryList({ items }: Props) {
             <h2 className="section-title">Danh mục</h2>
             <div className="category-list">
                 {categories.map((c) => (
-                    <span key={c} className="category-chip">
+                    <Link key={c} to={`/category/${encodeURIComponent(c)}`} className="category-chip">
                         {c}
-                    </span>
+                    </Link>
                 ))}
             </div>
         </section>

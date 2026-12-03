@@ -1,0 +1,17 @@
+[
+  { "id": 1, "name": "Hồng Trà Đài Loan", "price": 21000, "image": "/fileuploads/Hồng Trà Đài Loan.jpg", "category": "Hồng Trà", "stock": 30, "description": "Hồng Trà Đài Loan. Hồng trà pha mới, vị đậm đà, hậu ngọt nhẹ." },
+  { "id": 2, "name": "Trà Bí Đao Ngô Gia", "price": 24000, "image": "/fileuploads/Trà Bí Đao Ngô Gia.jpg", "category": "Trà Bí Đao", "stock": 25, "description": "Trà Bí Đao Ngô Gia. Trà bí đao thanh mát, giải nhiệt ngày nóng." },
+  { "id": 3, "name": "Hồng Trà Bí Đao", "price": 24000, "image": "/fileuploads/Hồng Trà Bí Đao.jpg", "category": "Hồng Trà", "stock": 18, "description": "Hồng Trà Bí Đao. Hồng trà pha mới, vị đậm đà, hậu ngọt nhẹ." },
+  { "id": 4, "name": "Hồng Trà Vải Thiều", "price": 24000, "image": "/fileuploads/Hồng Trà Vải Thiều.jpg", "category": "Hồng Trà", "stock": 20, "description": "Hồng Trà Vải Thiều. Hồng trà pha mới, vị đậm đà, hậu ngọt nhẹ." },
+  { "id": 5, "name": "Trà Xanh Hoa Nhài", "price": 24000, "image": "/fileuploads/Trà Xanh Hoa Nhài.jpg", "category": "Trà Xanh", "stock": 22, "description": "Trà Xanh Hoa Nhài. Trà xanh thơm dịu, ít ngọt, uống là tỉnh." },
+  { "id": 6, "name": "Trà Ô Long Bạch Đào", "price": 24000, "image": "/fileuploads/Trà Ô Long Bạch Đào.jpg", "category": "Trà Ô Long", "stock": 15, "description": "Trà Ô Long Bạch Đào. Trà ô long rang vừa, hương thơm đặc trưng." },
+  { "id": 7, "name": "Trà Xanh Bí Đao", "price": 24000, "image": "/fileuploads/Trà Xanh Bí Đao.jpg", "category": "Trà Xanh", "stock": 0, "description": "Trà Xanh Bí Đao. Trà xanh thơm dịu, ít ngọt, uống là tỉnh." },
+  { "id": 8, "name": "Trà Sữa Đài Loan", "price": 26000, "image": "/fileuploads/Trà Sữa Đài Loan.jpg", "category": "Trà Sữa", "stock": 40, "description": "Trà Sữa Đài Loan. Trà sữa béo thơm, pha theo công thức của quán." },
+  { "id": 9, "name": "Trà Sữa Uyên Ương", "price": 26000, "image": "/fileuploads/Trà Sữa Uyên Ương.jpg", "category": "Trà Sữa", "stock": 35, "description": "Trà Sữa Uyên Ương. Trà sữa béo thơm, pha theo công thức của quán." },
+  { "id": 10, "name": "Trà Xanh Sữa", "price": 29000, "image": "/fileuploads/Trà Xanh Sữa.jpg", "category": "Trà Xanh", "stock": 28, "description": "Trà Xanh Sữa. Trà xanh thơm dịu, ít ngọt, uống là tỉnh." },
+  { "id": 11, "name": "Trà Sữa Ô Long", "price": 29000, "image": "/fileuploads/Trà Sữa Ô Long.jpg", "category": "Trà Sữa", "stock": 26, "description": "Trà Sữa Ô Long. Trà sữa béo thơm, pha theo công thức của quán." },
+  { "id": 12, "name": "Trà Sữa Vải Thiều", "price": 29000, "image": "/fileuploads/Trà Sữa Vải Thiều.jpg", "category": "Trà Sữa", "stock": 24, "description": "Trà Sữa Vải Thiều. Trà sữa béo thơm, pha theo công thức của quán." },
+  { "id": 13, "name": "Trà Sữa Trân Châu Đường Đen", "price": 31000, "image": "/fileuploads/Trà Sữa Trân Châu Đường Đen.jpg", "category": "Trà Sữa", "stock": 50, "description": "Trà Sữa Trân Châu Đường Đen. Trà sữa béo thơm, pha theo công thức của quán." },
+  { "id": 14, "name": "Trà Sữa Socola", "price": 33000, "image": "/fileuploads/Trà Sữa Socola.jpg", "category": "Trà Sữa", "stock": 12, "description": "Trà Sữa Socola. Trà sữa béo thơm, pha theo công thức của quán." },
+  { "id": 15, "name": "Trà Sữa Khoai Môn Nghiền", "price": 35000, "image": "/fileuploads/Trà Sữa Khoai Môn Nghiền.jpg", "category": "Trà Sữa", "stock": 10, "description": "Trà Sữa Khoai Môn Nghiền. Trà sữa béo thơm, pha theo công thức của quán." }
+]
